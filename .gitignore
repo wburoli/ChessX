@@ -1,0 +1,9 @@
+﻿/target/
+**/*.rs.bk
+*.log
+*.tmp
+*_config.json
+config.json
+library.db*
+captures/
+logs/
